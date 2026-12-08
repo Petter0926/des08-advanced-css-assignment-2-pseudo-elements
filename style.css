@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Pseudo-class bruker bare én : , mens pseudo-elementer bruker :: (dobbel) */
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: rgba(255, 255, 255, 0.735);
+}
+
+.large-title {
+  padding: 20px;
+  font-size: 28px;
+}
+
+.large-title::before {
+  content: " ~ ";
+  font-size: 32px;
+  color: sandybrown;
+}
+
+.large-title::after {
+  content: " ~ ";
+  font-size: 32px;
+  color: lightskyblue;
+}
+
+.container {
+  /* border: 1px solid red; */
+  padding: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.destinations {
+  margin-top: 5px;
+  list-style: inside;
+}
+
+.place {
+  font-size: large;
+  margin: 0px 20px;
+  width: 25%;
+}
+
+.place:first-child {
+  color: seagreen;
+}
+
+.place:last-child {
+  color: steelblue;
+}
+
+.place::after {
+  content: "  🌟";
+  color: blue;
+  font-size: 20px;
+}
+
+.place:nth-child(odd) {
+  background-color: beige;
+}
+
+.button {
+  font-size: large;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.button:hover {
+  background-color: aliceblue;
+}
